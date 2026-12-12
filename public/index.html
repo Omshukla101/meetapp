@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meeting Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="top-section">
+            <!-- Slots rendered dynamically from backend (/api/slots) -->
+            <div id="slots" class="slots-list"></div>
+
+            <!-- Booking form appears when a time slot is clicked -->
+            <div id="form-container" class="form-container"></div>
+        </div>
+
+        <h2 class="section-title">Scheduled meetings</h2>
+
+        <!-- Scheduled meeting cards rendered dynamically from backend (/api/bookings) -->
+        <div id="meetings" class="meetings-grid"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+* {
+    box-sizing: border-box;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+body {
+    margin: 0;
+    padding: 32px 24px;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+.container {
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.top-section {
+    display: flex;
+    align-items: flex-start;
+    gap: 64px;
+    min-height: 250px;
+}
+
+.slots-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 220px;
+}
+
+.slot-btn {
+    width: 100%;
+    padding: 10px 14px;
+    background-color: #ffffff;
+    border: 1.5px solid #4854a8;
+    border-radius: 3px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.slot-btn:hover:not(:disabled) {
+    background-color: #f4f6ff;
+}
+
+.slot-btn.active {
+    background-color: #eef1ff;
+    border-width: 2px;
+}
+
+.slot-btn:disabled {
+    border-color: #bbbbbb;
+    background-color: #f7f7f7;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.slot-time {
+    font-size: 14px;
+    color: #3f4aa1;
+}
+
+.slot-available {
+    font-size: 13px;
+    color: #2e7d32;
+}
+
+.slot-btn:disabled .slot-available {
+    color: #c62828;
+}
+
+.form-container {
+    min-width: 300px;
+}
+
+.booking-card {
+    background-color: #ffffff;
+    border: 1px solid #8fd3b6;
+    border-radius: 6px;
+    padding: 22px 20px;
+    width: 310px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.selected-time-note {
+    font-size: 13px;
+    color: #3f4aa1;
+    margin: 0 0 12px 0;
+    font-weight: bold;
+}
+
+.booking-card label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.booking-card input {
+    width: 100%;
+    padding: 9px 10px;
+    margin-bottom: 14px;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.book-btn {
+    background-color: #1277e8;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 9px 18px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+}
+
+.book-btn:hover {
+    background-color: #0e63c5;
+}
+
+.section-title {
+    text-align: center;
+    margin: 48px 0 36px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.meetings-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+.meeting-card {
+    background-color: #efefef;
+    border: 1px solid #dcdcdc;
+    border-radius: 4px;
+    padding: 26px 20px 20px;
+    width: 245px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.meeting-card h3 {
+    margin: 0 0 14px 0;
+    font-size: 19px;
+    font-weight: normal;
+}
+
+.meeting-card p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.meeting-card a {
+    color: #1a0dab;
+    text-decoration: underline;
+}
+
+.cancel-btn {
+    align-self: flex-start;
+    background-color: #1277e8;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 7px 14px;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+}
+
+.cancel-btn:hover {
+    background-color: #0e63c5;
+}
+
+.empty-state {
+    color: #666666;
+    font-size: 15px;
+    margin: 0 auto;
+}
