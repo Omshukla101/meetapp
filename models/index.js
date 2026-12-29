@@ -2,7 +2,7 @@ const Slot = require('./Slot');
 const Booking = require('./Booking');
 
 // One time slot can have multiple bookings
-Slot.hasMany(Booking, { foreignKey: 'slotId', onDelete: 'CASCADE' });
+Slot.hasMany(Booking, { foreignKey: 'slotId'});
 Booking.belongsTo(Slot, { foreignKey: 'slotId' });
 
 // Seed default backend-controlled slots if table is empty

@@ -62,8 +62,12 @@ async function createGoogleMeetLink() {
 
         return response.data.meetingUri;
     } catch (error) {
-        console.error('Google Meet API error:', error.response?.data || error.message);
-        throw new Error('Failed to create Google Meet link');
+        console.error(
+            'Google Meet API error:',
+            error.response?.data || error.message,
+            '-> Visit http://localhost:' + (process.env.PORT || 3000) + '/auth/google to get a matching GOOGLE_REFRESH_TOKEN. Using demo Meet link for now.'
+        );
+        return generateDemoMeetLink();
     }
 }
 

@@ -6,7 +6,7 @@ const { createGoogleMeetLink } = require('../utils/googleMeet');
 async function getSlots(req, res) {
     try {
         const slots = await Slot.findAll({
-            order: [['id', 'ASC']]
+            order: [['id']]
         });
         res.json(slots);
     } catch (error) {
@@ -33,8 +33,8 @@ async function getBookings(req, res) {
             name: b.name,
             email: b.email,
             slotId: b.slotId,
-            time: b.Slot.time,
-            meetLink: b.Slot.meetLink
+            time: b.Slot?.time || 'N/A',
+            meetLink: b.Slot?.meetLink || ''
         }));
 
         res.json(formatted);
@@ -48,7 +48,7 @@ async function getBookings(req, res) {
 async function createBooking(req, res) {
     const { name, email, slotId } = req.body;
 
-    if (!name || !email || !slotId) {
+    if (!name || !name.trim() || !email || !email.trim() || !slotId) {
         return res.status(400).json({ message: 'Name, email, and slotId are required' });
     }
 
